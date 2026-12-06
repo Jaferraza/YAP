@@ -1,4 +1,4 @@
-import Navbar from "./skills.jsx";
+import Navbar from "./navbar.jsx";
 import About from "./about.jsx";
 import Footer from "./footer.jsx";
 import Skills from "./skills.jsx";

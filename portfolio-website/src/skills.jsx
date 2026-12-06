@@ -2,7 +2,7 @@ export default function Skills() {
     const skills = ["Python", "C", "JavaScript", "GDscript"];
     return(
         <section id="skills"
-            className="[px-10 w-full my-40 max-w-5xl mx-auto">
+            className="px-10 w-full my-40 max-w-5xl mx-auto">
                 <h2 className="text-center text-6xl text-emerald-500 font-bold">
                 My Skills
                 </h2>
