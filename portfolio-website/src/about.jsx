@@ -18,7 +18,7 @@ export default function About() {
                 </h2>
             </div>
             <p>
-                Reminder to self: insert a discription here
+                I am a 16 year old
             </p>
             <p>
                 More items to be written...
