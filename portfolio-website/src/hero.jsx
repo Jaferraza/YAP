@@ -8,16 +8,14 @@ export default function Hero() {
                 Hi and welcome to
             </h4>
         <h2 className="text-center text-emerald-500 text-5xl font-bold">
-            My portfolio website
+            MY PORTFOLIO WEBSITE
         </h2>
         </div>
         <p className="text-center">
-            Your friendly herobrine
+            Made using Javascript, React and Tailwindcss
         </p>
         </div>
-        <div className="flex-1">
-        <img src="website logo to be added" alt="hello.svg" className="w-full h-full bg-cover"/>        
-        </div>
+        
         </section>
     );
 }

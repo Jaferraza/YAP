@@ -15,7 +15,7 @@ export default function About() {
                 I am a 16 year old studying in college with plans to persue a Computer Science Degree. I spend most of my time building software, playing and developing games. I use arch btw
             </p>
             <p>
-                More items to be written...
+                I have also participated in Daydream (2025) and currently participating in MFG Gamblers Jam
             </p>
             </div>
         </section>
