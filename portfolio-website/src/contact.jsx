@@ -19,6 +19,12 @@ export default function Contact() {
             @Jaferraza
         </span>
         </a>
+        <a rel="nonreferrer" target="_blank" className="text-center">
+        Discord: 
+        <span className="font-bold">
+            jafjafdagoat
+        </span>
+        </a>
         </div>
             </section>
     );
